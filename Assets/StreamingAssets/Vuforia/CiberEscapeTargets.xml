@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="IDENTIDAD" size="0.200000 0.200000" />
+    <ImageTarget name="PHISING" size="0.200000 0.200000" />
+    <ImageTarget name="MENSAJES" size="0.200000 0.200000" />
+  </Tracking>
+</QCARConfig>
